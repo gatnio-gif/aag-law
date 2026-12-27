@@ -39,6 +39,12 @@ def home(g):
         <div class="rank-badge"><svg width="26" height="33" viewBox="0 0 100 128" aria-hidden="true"><use href="#aagLogo"></use></svg><span>{r}</span></div>
       </div>''' for k, n, r in PARTNERS)
     body = f'''
+<section class="greeting" aria-label="ברכה לשנה האזרחית החדשה">
+  <picture>
+    <source media="(max-width:700px)" srcset="images/greeting-2027-mobile.jpg" width="1080" height="1350">
+    <img src="images/greeting-2027.jpg" alt="משרד עורכי דין א.א.ג מאחל שנה אזרחית טובה, 2027. שתהיה שנה של בריאות, שקט וימים טובים. תודה ללקוחות, לעמיתים ולחברים על האמון. בתמונה: עו&quot;ד אהרון אקסול, עו&quot;ד חיים אפרגן ועו&quot;ד יצחק גטניו." width="2400" height="1260">
+  </picture>
+</section>
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-head">

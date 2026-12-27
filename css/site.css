@@ -498,3 +498,6 @@ footer a:hover{color:var(--white);}
 .hero .eyebrow,.page-hero .eyebrow,.partners .eyebrow,.about .eyebrow,.contact-cta .eyebrow{color:var(--gold-2);}
 .hero .eyebrow::before,.partners .eyebrow::before,.about .eyebrow::before{background:var(--gold-2);}
 .disclaimer{color:var(--steel-dark);}
+
+.greeting{padding:0;background:var(--ink);border-bottom:1px solid var(--line-dark);}
+.greeting img{display:block;width:100%;max-width:1080px;height:auto;margin-inline:auto;}
