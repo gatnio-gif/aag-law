@@ -503,3 +503,11 @@ footer a:hover{color:var(--white);}
 .greeting img{display:block;width:100%;max-width:1080px;height:auto;margin-inline:auto;}
 
 footer a[href^="tel:"]{white-space:nowrap}
+
+/* Office film on the home page */
+.office-film{background:var(--paper);padding:min(12vw,84px) 0;}
+.office-film video{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;background:#13212d;margin-inline:auto;}
+.office-film details{max-width:960px;margin:10px auto 0;}
+.office-film summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--gold-text);font-weight:500;}
+.office-film summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+.office-film details p{max-width:70ch;margin:0 0 10px;}
