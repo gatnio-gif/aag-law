@@ -70,7 +70,7 @@ def home(g):
 <section class="office-film" id="film">
   <div class="wrap">
     <div class="section-head"><span class="eyebrow">סרטון היכרות</span><h2>המשרד בדקה אחת</h2></div>
-    <video controls playsinline preload="none" width="1600" height="900" poster="images/film-poster.jpg" aria-label="סרטון היכרות עם משרד עורכי דין א.א.ג">
+    <video controls playsinline preload="metadata" width="1600" height="900" poster="images/film-poster.jpg" aria-label="סרטון היכרות עם משרד עורכי דין א.א.ג">
       <source src="video/office-film.mp4" type="video/mp4">
     </video>
     <details>
